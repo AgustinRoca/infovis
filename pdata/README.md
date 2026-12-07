@@ -47,6 +47,9 @@ Instagram ofrece distintos datos a cuentas de creadores de contenido desde la ap
 ## Almacenamiento de datos
 Los datos fueron pasados a mano a una base de datos PostgreSQL. En el directorio data se encuentran todos los archivos .sql con los datos utilizados para la visualización
 
+Los nombres de usuario de las otras cuentas se reemplazaron por seudónimos (`usuario_001`, `usuario_002`, …), los mismos
+en todas las tablas; sólo se mantiene el de la propia cuenta, `codingroute`.
+
 <img src="images/database_structure.png" width="700">
 
 ## Boceto de visualización
