@@ -7,6 +7,7 @@ GitHub Pages.
 
 * [Hola Mundo](https://agustinroca.github.io/infovis/index.html)
 * [Zoo](https://agustinroca.github.io/infovis/zoo.txt)
+* [Nube de palabras](wordcloud.png) de las definiciones de visualización de la información
 * [Datos personales: insights de Instagram](https://agustinroca.github.io/infovis/pdata/pdata.html) (código y datos en
   [`pdata/`](pdata/README.md))
 

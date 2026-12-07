@@ -5,7 +5,7 @@
 
 * @codingroute
 * 550+ seguidores
-* 61 publicaciones a lo largo de 3 meses (enero, febrero y marzo 2021)
+* 61 publicaciones en algo más de 3 meses (del 25/12/2020 al 3/4/2021)
 
 ## Datos
 Instagram ofrece distintos datos a cuentas de creadores de contenido desde la aplicación.
